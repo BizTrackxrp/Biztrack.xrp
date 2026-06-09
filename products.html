@@ -1433,6 +1433,11 @@
       currentLabelBatch = null;
       currentLabelImage = null;
     };
+  window.remakeProduct = function(product) {
+      if (typeof product === 'string') product = JSON.parse(product);
+      sessionStorage.setItem('biztrack_remake', JSON.stringify(product));
+      window.location.href = 'dashboard.html?remake=1';
+    };
 
     window.selectSize = function(el) {
       document.querySelectorAll('.size-option').forEach(o => o.classList.remove('selected'));
@@ -1791,6 +1796,7 @@ if (!isBatch) {
   actions += '<button class="btn btn-secondary" onclick=\'openBatchModal(' + JSON.stringify(product).replace(/'/g, "\\'") + ')\'><i class="fas fa-list"></i> Items (' + itemCount + ')</button>';
   actions += '<button class="btn btn-success" onclick="openZipModal(\'' + product.batchGroupId + '\', \'' + escapeHtml(displayTitle).replace(/'/g, "\\'") + '\')"><i class="fas fa-download"></i> Label</button>';
 }
+      actions += '<button class="btn btn-outline" onclick=\'remakeProduct(' + JSON.stringify(product).replace(/'/g, "\\'") + ')\'><i class="fas fa-redo"></i> Remake</button>';
 
       return '<div class="product-card"><div class="product-card-header"><div><div class="product-card-title">' + escapeHtml(displayTitle) + '</div><div class="product-card-sku">' + escapeHtml(displaySku) + '</div></div><div class="product-card-badges">' + badges + '</div></div><div class="product-card-body"><div class="product-card-meta"><div class="meta-item"><div class="meta-item-label">Batch #</div><div class="meta-item-value">' + escapeHtml(product.batchNumber || 'N/A') + '</div></div><div class="meta-item"><div class="meta-item-label">Created</div><div class="meta-item-value">' + createdDate + '</div></div></div><div class="product-card-actions">' + actions + '</div></div></div>';
     }

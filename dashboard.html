@@ -1408,6 +1408,8 @@
     // INDUSTRY HANDLING
     // ==========================================
     async function loadIndustryPreference() {
+      // Skip during a remake so we don't override the product's own industry
+      if (new URLSearchParams(window.location.search).get('remake') && sessionStorage.getItem('biztrack_remake')) return;
       try {
         const response = await authenticatedFetch('/api/industry-preference');
         const data = await response.json();
@@ -1864,6 +1866,83 @@
     loadIndustryPreference();
     loadRewardsSettings();
     applyIndustryContent();
+    // ==========================================
+    // REMAKE — pre-fill from a previous product
+    // ==========================================
+    (function applyRemake() {
+      const params = new URLSearchParams(window.location.search);
+      if (!params.get('remake')) return;
+      const raw = sessionStorage.getItem('biztrack_remake');
+      if (!raw) return;
+      sessionStorage.removeItem('biztrack_remake');
+
+      let p;
+      try { p = JSON.parse(raw); } catch (e) { return; }
+      let meta = p.metadata || {};
+      if (typeof meta === 'string') { try { meta = JSON.parse(meta); } catch (e) { meta = {}; } }
+
+      // Industry (reveals net quantity for food)
+      if (meta.industryType) {
+        currentIndustry = meta.industryType;
+        document.getElementById('industrySelect').value = currentIndustry;
+        handleIndustryChange();
+      }
+
+      // Core fields
+      document.getElementById('dashProdName').value = p.productName || '';
+      document.getElementById('dashSku').value = meta.batchSkuPrefix || p.sku || '';
+      document.getElementById('dashBatch').value = p.batchNumber || '';
+      document.getElementById('dashMetadata').value = meta.notes || '';
+
+      // Net quantity
+      if (meta.netQuantity) {
+        document.getElementById('netQuantityGroup').style.display = 'block';
+        document.getElementById('netQuantityValue').value = meta.netQuantity.value ?? '';
+        document.getElementById('netQuantityUnit').value = meta.netQuantity.unit || '';
+      }
+
+      // Nutrition facts
+      if (meta.nutritionFacts) {
+        nutritionData = meta.nutritionFacts;
+        loadNutritionForm(nutritionData);
+        document.getElementById('nutritionLink').classList.add('has-data');
+        document.getElementById('nutritionLinkText').textContent = 'Nutritional Table (click to edit)';
+        document.getElementById('nutritionStatus').style.display = 'block';
+      }
+
+      // If the original was a batch, turn batch mode back on
+      if (p.isBatchGroup) {
+        if (!isBatchMode) toggleBatchMode();
+        document.getElementById('batchQuantity').value =
+          (p.items && p.items.length) || p.quantity || p.batchQuantity || 1;
+        document.getElementById('sameSku').checked = !meta.batchSkuPrefix;
+      }
+
+      // Reference banner (old photos shown but NOT carried over — see note below)
+      const photos = p.photoUrls || p.photo_urls || [];
+      const photosHtml = (Array.isArray(photos) && photos.length)
+        ? '<div style="margin-top:0.5rem;display:flex;gap:0.5rem;flex-wrap:wrap;">'
+          + photos.map(u => '<img src="' + u + '" style="width:48px;height:48px;object-fit:cover;border-radius:6px;border:1px solid #BBF7D0;" />').join('')
+          + '</div><p style="font-size:0.8rem;color:#047857;margin-top:0.4rem;">↑ Last batch\'s photos (reference). Add fresh ones below if needed.</p>'
+        : '<p style="font-size:0.8rem;color:#047857;margin-top:0.4rem;">Add fresh photos below if needed.</p>';
+
+      const banner = document.createElement('div');
+      banner.style.cssText = 'background:#F0FDF4;border:2px solid #10B981;border-radius:12px;padding:1rem 1.25rem;margin-bottom:1.5rem;color:#065F46;';
+      banner.innerHTML =
+        '<div style="font-weight:700;display:flex;align-items:center;gap:0.5rem;"><i class="fas fa-redo"></i> Remaking: '
+        + escapeHtml(p.productName || 'product') + '</div>'
+        + '<p style="font-size:0.9rem;margin-top:0.35rem;">Everything from your last batch is pre-filled. '
+        + '<strong>Update the Batch Number to your new date</strong>, review the rest, then mint.</p>'
+        + photosHtml;
+
+      const card = document.querySelector('.card');
+      card.insertBefore(banner, document.getElementById('batchToggleContainer'));
+
+      // Jump them straight to the date field
+      const batchField = document.getElementById('dashBatch');
+      batchField.focus();
+      batchField.select();
+    })();
   </script>
 </body>
 </html>

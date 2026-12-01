@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="BizTrack">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e40af"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)"/>
+  <!-- QR-style corner brackets + check -->
+  <path d="M16 16h10v3H19v7h-3V16zm22 0h10v10h-3v-7h-7V16zM16 38h3v7h7v3H16V38zm25 7v-7h3v10H38v-3h3z" fill="#fff"/>
+  <path d="M24.5 33.2l5 5 10.5-11.2 2.3 2.2-12.8 13.6-7.2-7.2 2.2-2.4z" fill="#fff"/>
+</svg>

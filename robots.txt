@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Pharmaceutical marketing pages are being retired from the public site.
+# They may still exist on the server; please do not index them.
+Disallow: /pharmaceutical.html
+Disallow: /pricing-pharma.html
+
+Sitemap: https://www.biztrack.io/sitemap.xml

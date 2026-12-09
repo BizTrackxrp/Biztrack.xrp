@@ -7,7 +7,9 @@
       "byline": "with Amery & CJ",
       "logo": "images/heavenly-squeeze-logo.jpg",
       "type": "Family-run lemonade brand",
-      "categories": ["Drinks"],
+      "categories": [
+        "Drinks"
+      ],
       "about": "A family-run lemonade brand, started by a dad with his two kids and his wife. Heavenly Squeeze is BizTrack's first customer.",
       "testimonial": {
         "quote": "I started my lemonade business with my two kids and my wife. We needed help making labels for nutrition facts and barcodes, and Zach with BizTrack came in clutch with exactly what we needed. He'll always have me and my family as supporters. Thank you for all the blessings you've helped bring to me and my family.",
@@ -15,5 +17,709 @@
       }
     }
   ],
-  "products": []
+  "products": [
+    {
+      "company": "heavenly-squeeze",
+      "name": "Sour candy",
+      "category": "Drinks",
+      "batch": "060326",
+      "sku": "Sourcandy01",
+      "created": "2026-06-03",
+      "verifyId": "BT-1780509668799-soxsso0lb",
+      "xrplTx": "AEF7410CACF2CF0A8B13EF8DB1D4A1873E92FA2AEC2395D27EEC35B0AFE8C957",
+      "notes": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Lavender",
+      "category": "Drinks",
+      "batch": "060326",
+      "sku": "Lavender01",
+      "created": "2026-06-03",
+      "verifyId": "BT-1780509890078-9jainivaz",
+      "xrplTx": "E16AA2F4453CBE14B11B25B658DB25F8CC316302A3C6B0E8C35E16A619E1DBEF",
+      "notes": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Peach & Cream",
+      "category": "Drinks",
+      "batch": "060326",
+      "sku": "P&C01",
+      "created": "2026-06-03",
+      "verifyId": "BT-1780510215616-vajggyx0i",
+      "xrplTx": "A9C2C87E87506B8A13466612ACA5475793FC43B731403FE31AF25B3A93D8D3D2",
+      "notes": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Peach",
+      "category": "Drinks",
+      "batch": "06326",
+      "sku": "Peach02",
+      "created": "2026-06-03",
+      "verifyId": "BT-1780515296353-3lhst2daj",
+      "xrplTx": "4F181DCB0805FA3BBF4C15F9B02E2630FB3037665ACE9D22179189A151F0E2BE",
+      "notes": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Mango",
+      "category": "Drinks",
+      "batch": "06326",
+      "sku": "Mango02",
+      "created": "2026-06-03",
+      "verifyId": "BT-1780515354044-r3uml8skw",
+      "xrplTx": "8E44C6124ABE33A5FBBC47EB2A637F1745149FE884E3989643F054F89BB80A39",
+      "notes": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Kiwi",
+      "category": "Drinks",
+      "batch": "06326",
+      "sku": "Kiwi02",
+      "created": "2026-06-03",
+      "verifyId": "BT-1780515779409-ndlprxapb",
+      "xrplTx": "D7F6FFE4DAD5014463F42658251474EF893200195F99D7CB00F4619364660C5E",
+      "notes": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Kiwi Lime",
+      "category": "Drinks",
+      "batch": "052026",
+      "sku": "Kiwilime01",
+      "created": "2026-05-20",
+      "verifyId": "BT-1779290490816-t9rbve1h3",
+      "xrplTx": "7F469F172537C7FAD85E6651BAFCC35BA88E3217A92FBD1BABBD5AB482F37F25",
+      "notes": "Made with real ingredients: Water, Lemon juice,sugar,natrual flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Water, lemons, sugar, natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Sour Candy",
+      "category": "Drinks",
+      "batch": "052026",
+      "sku": "SourCandy001",
+      "created": "2026-05-20",
+      "verifyId": "BT-1779290915397-vc9pxxpbe",
+      "xrplTx": "2110CD8E3A42D87262DFDF035D2290A2367D211C51FACE39C3C01997392BF2FB",
+      "notes": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "lavender",
+      "category": "Drinks",
+      "batch": "052026",
+      "sku": "Lavender01",
+      "created": "2026-05-20",
+      "verifyId": "BT-1779291055001-ix28iyde9",
+      "xrplTx": "027A7517FAB4BE09DDB4A95D3FAC6E18705D9AAE8A97B612A2433F2EE0A6DC92",
+      "notes": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Green Apple",
+      "category": "Drinks",
+      "batch": "052026",
+      "sku": "greenApple001",
+      "created": "2026-05-20",
+      "verifyId": "BT-1779291189331-hha20rxet",
+      "xrplTx": "73917E0D18C66BC1252C34A661B7CCADC52442C90A0F7B61697B8F915D00204D",
+      "notes": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Mango",
+      "category": "Drinks",
+      "batch": "052026",
+      "sku": "Mango002",
+      "created": "2026-05-20",
+      "verifyId": "BT-1779291301840-arpf6454y",
+      "xrplTx": "821E78E3800AA5B66497E3D8D2DBE428D698354B832CECCE4228AD0072BA39EC",
+      "notes": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Cherry",
+      "category": "Drinks",
+      "batch": "052026",
+      "sku": "Cherry01",
+      "created": "2026-05-20",
+      "verifyId": "BT-1779291432865-9w4wcm8x8",
+      "xrplTx": "253FE922672FF595F22B35F3BCFF690E8C368CF62BD27EBEC049E79B599C97D9",
+      "notes": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "coconut",
+      "category": "Drinks",
+      "batch": "052026",
+      "sku": "coco001",
+      "created": "2026-05-20",
+      "verifyId": "BT-1779291540571-macsltji1",
+      "xrplTx": "DF24C3C168A491A0991A6471D2CF32684A3355D9C450E0D3F28309C65449A4CE",
+      "notes": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Peach and Cream",
+      "category": "Drinks",
+      "batch": "052026",
+      "sku": "Peachy cream",
+      "created": "2026-05-20",
+      "verifyId": "BT-1779291803214-44w9anhwn",
+      "xrplTx": "3A77516650D5F090F64440C0E49E5F82991E0D13E12CE4D3B465CA72D073E306",
+      "notes": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Made with real fruit ingredients: Water, Sugar, Lemons, Natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Blue Rasberry",
+      "category": "Drinks",
+      "batch": "022026",
+      "sku": "BLU2450",
+      "created": "2026-02-20",
+      "verifyId": "BT-1771612142450-z6z05s4z6",
+      "xrplTx": "0BE7F74308B7C2E25422763BEE28E9FBF28292485D13E84D2F60E53F71D406A4",
+      "notes": "Made with real ingredients: Lemon juice, cane sugar, water, natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Water, lemon juice, cane sugar, natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Strawberry",
+      "category": "Drinks",
+      "batch": "022026",
+      "sku": "STR0587",
+      "created": "2026-02-20",
+      "verifyId": "BT-1771612340587-k18zt1ayl",
+      "xrplTx": "26263C9E73B140B0BB1A4F66BD6AF63BBA26B6AA616EE3D3F3939E62A752A5BE",
+      "notes": "Made with real fruit: Cane sugar, lemon juice, water, natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Water, lemon juice, cane sugar, natural flavoring",
+        "servingSize": "16oz (473)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Watermelon",
+      "category": "Drinks",
+      "batch": "022026",
+      "sku": "WAT2418",
+      "created": "2026-02-20",
+      "verifyId": "BT-1771621302418-abthm96bn",
+      "xrplTx": "3CB57FC61CAB261AA461A24DC1EA8ABD144ABAFBF03DF73F6D340660EABA120E",
+      "notes": "Made with real fruit: Cane sugar, Water, Lemon juice, natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Water, lemon juice, cane sugar, natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Kiwi Lime",
+      "category": "Drinks",
+      "batch": "021426",
+      "sku": "KIW9243",
+      "created": "2026-02-13",
+      "verifyId": "BT-1771010429243-5gjstzjxi",
+      "xrplTx": "3CBA4A6A7EA5D9074C208BCFD282B130A46D141F10751F3C647BA18330BD8C17",
+      "notes": "Made with real ingredients: Lemon juice, cane sugar, water, Natural flavoring",
+      "nutrition": {
+        "sodium": "10",
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Water, lemon juice, Cane sugar, Natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Peach Mango",
+      "category": "Drinks",
+      "batch": "021426",
+      "sku": "PEA5554",
+      "created": "2026-02-13",
+      "verifyId": "BT-1771010735554-6macd5jtd",
+      "xrplTx": "A6DAF1F43A3DEA778FF8E372CB1EABF84001B04A9E018A10E3C8A068CFC37C6B",
+      "notes": "Water, lemon juice, Cane sugar, Natural flavoring",
+      "nutrition": {
+        "sodium": "10",
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Water, lemon juice, Cane sugar, Natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Peach",
+      "category": "Drinks",
+      "batch": "021426",
+      "sku": "PEA1729",
+      "created": "2026-02-13",
+      "verifyId": "BT-1771011811729-of8j0q1t1",
+      "xrplTx": "F73DBBD7713D8B74F35CDDDFAA59096482C2F3A21EE164EB5E52871F64BB1008",
+      "notes": "Water, lemon juice, Cane sugar, Natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Water, lemon juice, Cane sugar, Natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Classic lemonade",
+      "category": "Drinks",
+      "batch": "021426",
+      "sku": "CLA7074",
+      "created": "2026-02-13",
+      "verifyId": "BT-1771012117074-l1mof7sy1",
+      "xrplTx": "FB79F22E1F48F162293060E7B5551E97593698FA258360628EEE06FBE636440E",
+      "notes": "Water, lemon juice, Cane sugar, Natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Water, lemon juice, Cane sugar, Natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Pineapple",
+      "category": "Drinks",
+      "batch": "02626",
+      "sku": "PIN7629",
+      "created": "2026-02-09",
+      "verifyId": "BT-1770650187629-epwrcafuh",
+      "xrplTx": "2B57C374CE37DF98368AB000772581C51C533DD5B9AEAFD58D71B2494A4CC1EB",
+      "notes": "Made with real fruit: Lemons juice, water, Cane sugar, Natural flavoring",
+      "nutrition": {
+        "sodium": "10",
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Water, Lemon juice, Cane sugar, Natural flavoring",
+        "servingSize": "16oz (473 ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Peach",
+      "category": "Drinks",
+      "batch": "12326",
+      "sku": "PEA9475",
+      "created": "2026-01-21",
+      "verifyId": "BT-1768977569475-1749fibzc",
+      "xrplTx": "9E13EB10D1B2F05413D8FCBD7D937EDF555FFCE2136EE60381D6DC760DDAF128",
+      "notes": "Made with real fruit, Lemon juice, water, cane sugar, natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Water, lemon juice, cane sugar, natural flavoring",
+        "servingSize": "16oz (473 ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Blue raspberry & Cream",
+      "category": "Drinks",
+      "batch": "12326",
+      "sku": "BLU6006",
+      "created": "2026-01-21",
+      "verifyId": "BT-1769010736006-hxuaaogxt",
+      "xrplTx": "505FBDF464CF9BD7C5A68ED5D3F2F29D02E2DD80DBC970037705D37B8D859151",
+      "notes": "Made with real fruit, Lemon juice, cane sugar, water, natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Made with real fruit, Lemon juice, cane sugar, water, natural flavoring",
+        "servingSize": "16 oz ( 473 ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Strawberry & cream",
+      "category": "Drinks",
+      "batch": "12326",
+      "sku": "STR8447",
+      "created": "2026-01-21",
+      "verifyId": "BT-1769010898447-1r8nqsgce",
+      "xrplTx": "D418DD56781B64931D41171045C5F17CE671A85A4312B52C3388498D5499FDFC",
+      "notes": "Made with real fruit, Lemon juice, cane sugar, water, natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Made with real fruit, Lemon juice, cane sugar, water, natural flavoring",
+        "servingSize": "16oz (473 ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Tropical Fusion",
+      "category": "Drinks",
+      "batch": "12326",
+      "sku": "TRO3672",
+      "created": "2026-01-21",
+      "verifyId": "BT-1769011063672-286d9e0g1",
+      "xrplTx": "2DDFB2CEB50EF9474A82948F132EFC4CB68610D328C20F8FFCE6AF54F7309A24",
+      "notes": "Made with real fruit, Lemon juice, cane sugar, water, natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Made with real fruit, Lemon juice, cane sugar, water, natural flavoring",
+        "servingSize": "16oz (473 ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Classic Lemonade",
+      "category": "Drinks",
+      "batch": "12326",
+      "sku": "CLA1866",
+      "created": "2026-01-21",
+      "verifyId": "BT-1769011131866-did8qrvrj",
+      "xrplTx": "0BF54D430B3978741D3F08FFBBAE123FBA5CF0575931C636EC2D6944D901BC49",
+      "notes": "Made with real fruit, Lemon juice, cane sugar, water, natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Made with real fruit, Lemon juice, cane sugar, water, natural flavoring",
+        "servingSize": "16oz (473 ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Guava",
+      "category": "Drinks",
+      "batch": "12326",
+      "sku": "GUA8959",
+      "created": "2026-01-21",
+      "verifyId": "BT-1769011398959-uql5d9vmo",
+      "xrplTx": "53A14934689C2712E08899487FB7F020C33A0F2D00BAA01A80F906C8527B8FD9",
+      "notes": "Made with real fruit, Lemon juice, cane sugar, water, natural flavoring",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Made with real fruit, Lemon juice, cane sugar, water, natural flavoring",
+        "servingSize": "16oz (473 ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Peach",
+      "category": "Drinks",
+      "batch": "12026",
+      "sku": "PEA9992-001",
+      "created": "2026-01-20",
+      "verifyId": "BT-1768870660470-fcvt14t7w",
+      "xrplTx": "BC87A4F01A47A0CD387BEE3E6F86839CE4047C5531D9A1030069D0079058D8A1",
+      "notes": "Made with real fruit, Lemons, sugar, syrup",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "220",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "water, sugar, lemon, Torani syrup",
+        "servingSize": "1 bottle (220 ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Peach",
+      "category": "Drinks",
+      "batch": "12026",
+      "sku": "PEA2803-001",
+      "created": "2026-01-20",
+      "verifyId": "BT-1768870963325-6jjk639vy",
+      "xrplTx": "6E61AC4D94314E5C94F97EE3E6B8ACCAED77632BE4DE026562862F9F147FAABC",
+      "photos": [
+        "https://nj6ubn2sa3mswaor.public.blob.vercel-storage.com/batch-photo-1768870962803-1-kTWSYFlVXFEICKZrahYD2JbaD1MbNk.jpg"
+      ],
+      "notes": "Made with real fruit, Ingredients: Lemon juice, sugar, Natural flavoring, water",
+      "nutrition": {
+        "sugars": "68",
+        "calories": "250",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Water, Lemon juice, Cane sugar, Natural flavoring",
+        "servingSize": "16oz (473ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Guava",
+      "category": "Drinks",
+      "batch": "12026",
+      "sku": "Guava 001-001",
+      "created": "2026-01-20",
+      "verifyId": "BT-1768924039859-wescybod5",
+      "xrplTx": "A477D3ACE4B10B76E13DD639F96DF0491E49853DF7B1C8831BAA7E70C074956F",
+      "notes": "Made with real fruit, Ingredients: Lemon juice, water, cane sugar",
+      "nutrition": {
+        "sodium": "10",
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Water, lemon juice, cane sugar, Natural flavoring",
+        "servingSize": "1 bottle (473 ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Blue raspberry and cream",
+      "category": "Drinks",
+      "batch": "12026",
+      "sku": "blueras01",
+      "created": "2026-01-20",
+      "verifyId": "BT-1768925822141-24g885c2h",
+      "xrplTx": "F4CED8BA94AE60E0CC9098D2CDFA8F67CEB9CB4AFAD3B2654693F26580191E73",
+      "notes": "made with real fruit, Water, lemon juice, cane sugar, natural flavoring",
+      "nutrition": {
+        "sodium": "10",
+        "sugars": "68",
+        "calories": "270",
+        "totalCarbs": "70",
+        "addedSugars": "68",
+        "ingredients": "Water, lemon juice, cane sugar, natural flavoring",
+        "servingSize": "1 bottle (473 ml)",
+        "servingsPerContainer": "1"
+      }
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Blue raspberry",
+      "category": "Drinks",
+      "batch": "11526",
+      "sku": "BLU4933",
+      "created": "2026-01-16",
+      "verifyId": "BT-1768548264933-ko3mm3ldo",
+      "xrplTx": "595C3443BF68DA86C808147C3B57633DE75D61AD658330F01593200253BB33F2",
+      "notes": "Fresh Squeezed daily!\nMade with real fruit\nLocal pickup- Tacoma, WA"
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Strawberry Cream",
+      "category": "Drinks",
+      "batch": "11526",
+      "sku": "STR1306",
+      "created": "2026-01-16",
+      "verifyId": "BT-1768548541306-pu35aduam",
+      "xrplTx": "DDD02760BF83F3A07F2A1233CE9EEE145B39021789D6A4B88DF251BE46D5642A",
+      "notes": "Fresh Squeezed daily!\nMade with real fruit\nLocal pickup- Tacoma, WA"
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Peach Mango",
+      "category": "Drinks",
+      "batch": "11526",
+      "sku": "PEA7490",
+      "created": "2026-01-16",
+      "verifyId": "BT-1768548697490-nmmplrv9c",
+      "xrplTx": "DFA38003EC3498F5421759A39356990C653EC809675EB7827E6F66DD5799FB5F",
+      "notes": "Fresh Squeezed daily!\nMade with real fruit\nLocal pickup- Tacoma, WA"
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Tropical Fusion",
+      "category": "Drinks",
+      "batch": "11526",
+      "sku": "TRO0016",
+      "created": "2026-01-16",
+      "verifyId": "BT-1768548780016-399l4euok",
+      "xrplTx": "B53B7693530DA61325861E14887B843FA3E8F2FC57728C23A4C59A4B2411D4AA",
+      "notes": "Fresh Squeezed daily!\nMade with real fruit\nLocal pickup- Tacoma, WA"
+    },
+    {
+      "company": "heavenly-squeeze",
+      "name": "Blue raspberry",
+      "category": "Drinks",
+      "batch": "121525",
+      "sku": "BLU6706",
+      "created": "2025-12-15",
+      "verifyId": "BT-1765816476706-sdrm8szul",
+      "xrplTx": "8A73A5731DBFEA1310B1CE3CB23999E9237A5C225867FF32010FFE8907884954",
+      "notes": "Fresh Squeezed daily!\nMade with real fruit\nLocal pickup- Tacoma, WA"
+    }
+  ]
 }

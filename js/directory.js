@@ -18,10 +18,47 @@
   function proofPills(p) {
     var photos = (p.photos || []).length, videos = (p.videos || []).length, loc = mapsUrl(p.location);
     var out = [];
-    out.push('<span class="proof-pill' + (photos ? '' : ' none') + '">' + plural(photos, 'photo', 'photos') + '</span>');
-    out.push('<span class="proof-pill' + (videos ? '' : ' none') + '">' + plural(videos, 'video', 'videos') + '</span>');
-    out.push('<span class="proof-pill' + (loc ? '' : ' none') + '">' + (loc ? 'Location submitted' : 'No location yet') + '</span>');
-    return '<div class="proof-line">' + out.join('') + '</div>';
+    if (photos) out.push('<span class="proof-pill">' + plural(photos, 'photo', 'photos') + '</span>');
+    if (videos) out.push('<span class="proof-pill">' + plural(videos, 'video', 'videos') + '</span>');
+    if (loc) out.push('<span class="proof-pill">GPS location submitted</span>');
+    if (p.xrplTx) out.push('<span class="proof-pill">On the XRP Ledger</span>');
+    return out.length ? '<div class="proof-line">' + out.join('') + '</div>' : '';
+  }
+
+  function fmtDate(d) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || '');
+    if (!m) return d || '';
+    var months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    return months[parseInt(m[2], 10) - 1] + ' ' + parseInt(m[3], 10) + ', ' + m[1];
+  }
+
+  function nl2br(t) { return esc(t).replace(/\r?\n/g, '<br>'); }
+
+  var NUTRI_LABELS = [
+    ['servingSize', 'Serving size', ''], ['servingsPerContainer', 'Servings per container', ''],
+    ['calories', 'Calories', ''], ['totalFat', 'Total fat', 'g'], ['saturatedFat', 'Saturated fat', 'g'],
+    ['transFat', 'Trans fat', 'g'], ['cholesterol', 'Cholesterol', 'mg'], ['sodium', 'Sodium', 'mg'],
+    ['totalCarbs', 'Total carbohydrate', 'g'], ['fiber', 'Dietary fiber', 'g'], ['sugars', 'Total sugars', 'g'],
+    ['addedSugars', 'Added sugars', 'g'], ['protein', 'Protein', 'g'], ['vitaminD', 'Vitamin D', ''],
+    ['calcium', 'Calcium', ''], ['iron', 'Iron', ''], ['potassium', 'Potassium', '']
+  ];
+
+  function detailsBlock(p) {
+    var n = p.nutrition || {};
+    var notes = p.notes ? String(p.notes) : '';
+    var ingredients = n.ingredients ? String(n.ingredients) : '';
+    var facts = NUTRI_LABELS.filter(function (f) { return n[f[0]] !== undefined && n[f[0]] !== ''; });
+    if (!notes && !ingredients && !facts.length) return '';
+    var body = '';
+    if (notes) body += '<p class="d-label">Maker’s note</p><p class="d-text">' + nl2br(notes) + '</p>';
+    if (ingredients && ingredients.trim() !== notes.trim()) body += '<p class="d-label">Ingredients</p><p class="d-text">' + esc(ingredients) + '</p>';
+    if (facts.length) {
+      body += '<p class="d-label">Nutrition facts</p><table class="nf-table"><tbody>' + facts.map(function (f) {
+        return '<tr><th scope="row">' + f[1] + '</th><td>' + esc(n[f[0]]) + f[2] + '</td></tr>';
+      }).join('') + '</tbody></table>';
+    }
+    var label = facts.length ? 'Notes, ingredients &amp; nutrition' : (ingredients ? 'Maker’s note &amp; ingredients' : 'Maker’s note');
+    return '<details class="p-details"><summary>' + label + '</summary><div class="p-details-body">' + body + '</div></details>';
   }
 
   function companyCard(data, c) {
@@ -40,19 +77,22 @@
     var bits = [];
     if (p.batch) bits.push('Batch ' + esc(p.batch));
     if (p.sealDate) bits.push('Sealed ' + esc(p.sealDate));
+    if (p.created) bits.push('Added ' + esc(fmtDate(p.created)));
     var map = mapsUrl(p.location);
     var links = [];
-    if (p.verifyId) links.push('<a href="verify.html?id=' + encodeURIComponent(p.verifyId) + '">Open record</a>');
+    if (p.verifyId) links.push('<a class="btn-sm" href="verify.html?id=' + encodeURIComponent(p.verifyId) + '">Open record →</a>');
+    if (p.xrplTx) links.push('<a href="https://livenet.xrpl.org/transactions/' + encodeURIComponent(p.xrplTx) + '" target="_blank" rel="noopener">XRPL transaction</a>');
     if (map) links.push('<a href="' + esc(map) + '" target="_blank" rel="noopener">Where it was made</a>');
-    if (p.xrplTx) links.push('<a href="https://livenet.xrpl.org/transactions/' + encodeURIComponent(p.xrplTx) + '" target="_blank" rel="noopener">XRPL record</a>');
+    var title = p.verifyId ? '<a href="verify.html?id=' + encodeURIComponent(p.verifyId) + '">' + esc(p.name) + '</a>' : esc(p.name);
     return '<article class="card product-card">' +
-      (photo ? '<img class="thumb" src="' + esc(photo) + '" alt="' + esc(p.name) + '" loading="lazy">' : '') +
+      (photo ? '<a href="verify.html?id=' + encodeURIComponent(p.verifyId || '') + '"><img class="thumb" src="' + esc(photo) + '" alt="' + esc(p.name) + ' submitted by ' + esc(c.name) + '" loading="lazy"></a>' : '') +
       '<div><span class="tag">' + esc(p.category || 'Product') + '</span></div>' +
-      '<h3>' + esc(p.name) + '</h3>' +
+      '<h3>' + title + '</h3>' +
       '<div class="by">by <a href="company.html?c=' + encodeURIComponent(c.id) + '">' + esc(c.name) + '</a></div>' +
       (bits.length ? '<div class="meta">' + bits.join(' · ') + '</div>' : '') +
       (p.description ? '<p>' + esc(p.description) + '</p>' : '') +
       proofPills(p) +
+      detailsBlock(p) +
       (links.length ? '<div class="links">' + links.join('') + '</div>' : '') +
       '</article>';
   }
@@ -101,7 +141,7 @@
         } else if (!rows.length) {
           listEl.innerHTML = '<div class="empty"><h3>Nothing matches</h3><p>Try a different search or category.</p></div>';
         } else {
-          listEl.innerHTML = '<div class="grid">' + rows.map(function (p) { return productCard(data, p); }).join('') + '</div>';
+          listEl.innerHTML = '<div class="grid product-grid">' + rows.map(function (p) { return productCard(data, p); }).join('') + '</div>';
         }
       }
       chipsEl.addEventListener('click', function (e) {
@@ -144,7 +184,7 @@
           (t ? '<div class="card side-card" style="margin-top:1rem"><h3>What they say about BizTrack</h3><blockquote class="quote">“' + esc(t.quote) + '”<cite>— ' + esc(t.attribution) + '</cite></blockquote></div>' : '') +
           '</aside>' +
           '<div><h2 class="dir-h">Submissions</h2>' +
-          (prods.length ? '<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(250px,1fr))">' + prods.map(function (p) { return productCard(data, p); }).join('') + '</div>' : emptyProducts(c.name)) +
+          (prods.length ? '<div class="grid product-grid">' + prods.map(function (p) { return productCard(data, p); }).join('') + '</div>' : emptyProducts(c.name)) +
           '<div class="cta-row" style="margin-top:1.5rem"><a class="btn btn-outline" href="directory.html">← Back to all products</a></div></div>' +
         '</div></div></section>';
     }).catch(function () {

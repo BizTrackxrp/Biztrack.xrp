@@ -93,3 +93,13 @@
 .btn-sm:hover { background: var(--navy-soft); }
 .product-grid { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
 @media (max-width: 560px) { .product-grid { grid-template-columns: 1fr; } }
+
+/* Solo / batch labels */
+.type-tag { display:inline-block; font-size:.74rem; font-weight:700; letter-spacing:.04em; text-transform:uppercase; padding:.2rem .6rem; border-radius:999px; }
+.type-tag.is-solo { background:#f1f5f9; color:#475569; }
+.type-tag.is-batch { background:#ede9fe; color:#6d28d9; }
+.batch-items .bi-list { list-style:none; padding:.3rem 0 0; margin:0; }
+.batch-items .bi-list li { padding:.25rem 0; border-bottom:1px solid var(--line); overflow-wrap:anywhere; }
+.batch-items .bi-num { color:var(--faint); }
+.bi-meta { color:var(--faint); font-size:.82rem; }
+.foot-sub { display:block; font-weight:500; color:var(--faint); font-size:.82rem; }

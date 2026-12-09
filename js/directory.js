@@ -61,6 +61,28 @@
     return '<details class="p-details"><summary>' + label + '</summary><div class="p-details-body">' + body + '</div></details>';
   }
 
+  function isBatch(p) { return p.type === 'batch'; }
+  function typeTag(p) {
+    return '<span class="type-tag ' + (isBatch(p) ? 'is-batch' : 'is-solo') + '">' + (isBatch(p) ? 'Batch' : 'Solo') + '</span>';
+  }
+  function batchItems(p) {
+    if (!isBatch(p)) return '';
+    var items = p.items || [];
+    var list = items.map(function (it, i) {
+      var extra = [];
+      if (it.sku) extra.push('SKU ' + esc(it.sku));
+      return '<li><span class="bi-num">' + (i + 1) + '.</span> ' +
+        (it.verifyId ? '<a href="verify.html?id=' + encodeURIComponent(it.verifyId) + '">' + esc(it.name || p.name) + '</a>' : esc(it.name || p.name)) +
+        (extra.length ? ' <span class="bi-meta">' + extra.join(' · ') + '</span>' : '') + '</li>';
+    }).join('');
+    return '<details class="p-details batch-items"><summary>' + plural(items.length, 'item', 'items') + ' in this batch</summary>' +
+      '<ol class="bi-list">' + (list || '<li>No items listed.</li>') + '</ol></details>';
+  }
+  function submissionBreakdown(list) {
+    var b = list.filter(isBatch).length, solo = list.length - b;
+    return list.length ? solo + ' solo · ' + b + ' batch' + (b === 1 ? '' : 'es') : '';
+  }
+
   function companyCard(data, c) {
     var n = productsFor(data, c.id).length;
     return '<a class="card company-card" href="company.html?c=' + encodeURIComponent(c.id) + '">' +
@@ -68,7 +90,7 @@
       '<div><div class="co-name">' + esc(companyName(c)) + '</div><div class="co-type">' + esc(c.type || '') + '</div></div></div>' +
       '<div>' + (c.categories || []).map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('') + '</div>' +
       '<p>' + esc(c.about || '') + '</p>' +
-      '<div class="card-foot"><span>' + plural(n, 'submission', 'submissions') + '</span><span>View profile →</span></div></a>';
+      '<div class="card-foot"><span>' + plural(n, 'submission', 'submissions') + (n ? ' <span class="foot-sub">(' + submissionBreakdown(productsFor(data, c.id)) + ')</span>' : '') + '</span><span>View profile →</span></div></a>';
   }
 
   function productCard(data, p) {
@@ -86,12 +108,13 @@
     var title = p.verifyId ? '<a href="verify.html?id=' + encodeURIComponent(p.verifyId) + '">' + esc(p.name) + '</a>' : esc(p.name);
     return '<article class="card product-card">' +
       (photo ? '<a href="verify.html?id=' + encodeURIComponent(p.verifyId || '') + '"><img class="thumb" src="' + esc(photo) + '" alt="' + esc(p.name) + ' submitted by ' + esc(c.name) + '" loading="lazy"></a>' : '') +
-      '<div><span class="tag">' + esc(p.category || 'Product') + '</span></div>' +
+      '<div><span class="tag">' + esc(p.category || 'Product') + '</span>' + typeTag(p) + '</div>' +
       '<h3>' + title + '</h3>' +
       '<div class="by">by <a href="company.html?c=' + encodeURIComponent(c.id) + '">' + esc(c.name) + '</a></div>' +
       (bits.length ? '<div class="meta">' + bits.join(' · ') + '</div>' : '') +
       (p.description ? '<p>' + esc(p.description) + '</p>' : '') +
       proofPills(p) +
+      batchItems(p) +
       detailsBlock(p) +
       (links.length ? '<div class="links">' + links.join('') + '</div>' : '') +
       '</article>';
@@ -121,7 +144,7 @@
       data.products.forEach(function (p) { if (p.category) cats[p.category] = 1; });
       var active = 'All';
       stats.innerHTML = '<span class="stat">' + plural(data.companies.length, 'company', 'companies') + '</span>' +
-        '<span class="stat">' + plural(data.products.length, 'product record', 'product records') + '</span>';
+        '<span class="stat">' + plural(data.products.length, 'submission', 'submissions') + (data.products.length ? ' (' + submissionBreakdown(data.products) + ')' : '') + '</span>';
       coEl.innerHTML = data.companies.map(function (c) { return companyCard(data, c); }).join('');
       function drawChips() {
         var names = ['All'].concat(Object.keys(cats));
@@ -176,7 +199,7 @@
           '<p class="crumbs"><a href="directory.html">Directory</a> / ' + esc(c.name) + '</p>' +
           '<div class="profile-top"><img class="profile-logo" src="' + esc(c.logo) + '" alt="' + esc(c.name) + ' logo" width="140" height="140">' +
           '<div><h1>' + esc(companyName(c)) + '</h1><p class="lede">' + esc(c.type || '') + '</p>' +
-          '<div class="stat-row"><span class="stat">' + plural(prods.length, 'submission', 'submissions') + '</span>' +
+          '<div class="stat-row"><span class="stat">' + plural(prods.length, 'submission', 'submissions') + (prods.length ? ' (' + submissionBreakdown(prods) + ')' : '') + '</span>' +
           (c.categories || []).map(function (x) { return '<span class="stat">' + esc(x) + '</span>'; }).join('') + '</div></div></div>' +
         '</div></section>' +
         '<section class="section bg-page"><div class="section-inner"><div class="profile-grid">' +

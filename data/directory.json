@@ -1,0 +1,19 @@
+{
+  "_readme": "Public directory data for biztrack.io. Add a company to \"companies\" and its products to \"products\" (set product.company to the company id). Only add real records: real photos, videos and locations the maker has submitted. Nothing here is generated.",
+  "companies": [
+    {
+      "id": "heavenly-squeeze",
+      "name": "Heavenly Squeeze",
+      "byline": "with Amery & CJ",
+      "logo": "images/heavenly-squeeze-logo.jpg",
+      "type": "Family-run lemonade brand",
+      "categories": ["Drinks"],
+      "about": "A family-run lemonade brand, started by a dad with his two kids and his wife. Heavenly Squeeze is BizTrack's first customer.",
+      "testimonial": {
+        "quote": "I started my lemonade business with my two kids and my wife. We needed help making labels for nutrition facts and barcodes, and Zach with BizTrack came in clutch with exactly what we needed. He'll always have me and my family as supporters. Thank you for all the blessings you've helped bring to me and my family.",
+        "attribution": "Heavenly Squeeze, with Amery & CJ"
+      }
+    }
+  ],
+  "products": []
+}

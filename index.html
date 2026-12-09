@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BizTrack — A QR on your pack for nutrition, ingredients, and your story</title>
-  <meta name="description" content="BizTrack gives small food and drink makers a QR code for the pack. Shoppers scan it with their phone camera to see nutrition, ingredients, origin, and batch story. No app. No wallet. Free plan includes 10 QR codes.">
+  <title>BizTrack — A public record of what companies actually make</title>
+  <meta name="description" content="Anything you eat, drink or put on your body — food, drinks, makeup, cosmetics, skincare. Makers submit photos, videos and where it was made, and every company gets a public profile of what it has produced.">
   <meta name="theme-color" content="#0f172a">
   <link rel="canonical" href="https://www.biztrack.io/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -13,8 +13,8 @@
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.biztrack.io/">
-  <meta property="og:title" content="BizTrack — A QR on your pack for nutrition, ingredients, and your story">
-  <meta property="og:description" content="Small food and drink makers: give shoppers a phone page for nutrition, ingredients, origin, and batch story. No app. No wallet.">
+  <meta property="og:title" content="BizTrack — A public record of what companies actually make">
+  <meta property="og:description" content="Anything you eat, drink or put on your body — food, drinks, makeup, cosmetics, skincare. Makers submit photos, videos and where it was made, and every company gets a public profile of what it has produced.">
   <meta property="og:image" content="https://www.biztrack.io/images/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -22,8 +22,8 @@
   <meta property="og:locale" content="en_US">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="BizTrack — A QR on your pack for nutrition, ingredients, and your story">
-  <meta name="twitter:description" content="Small food and drink makers: give shoppers a phone page for nutrition, ingredients, origin, and batch story. No app. No wallet.">
+  <meta name="twitter:title" content="BizTrack — A public record of what companies actually make">
+  <meta name="twitter:description" content="Anything you eat, drink or put on your body — food, drinks, makeup, cosmetics, skincare. Makers submit photos, videos and where it was made, and every company gets a public profile of what it has produced.">
   <meta name="twitter:image" content="https://www.biztrack.io/images/og-image.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -51,7 +51,7 @@
         "url": "https://www.biztrack.io/",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Web",
-        "description": "A web tool for small food and drink makers to create a QR code for the pack. Shoppers scan it to see nutrition, ingredients, origin, and batch story. Records are written as a permanent, checkable record on the XRP Ledger, with product details stored on IPFS. No app or crypto wallet required.",
+        "description": "A directory of real products you eat, drink or put on your body. Makers submit photos, videos and the location where each product was made; every company gets a public profile of its submissions. Records are written to the XRP Ledger, with product details stored on IPFS. No app or crypto wallet required.",
         "publisher": { "@id": "https://www.biztrack.io/#organization" },
         "offers": [
           {
@@ -562,36 +562,12 @@
     .bullets strong { display: block; margin-bottom: 0.2rem; }
     .bullets span { color: var(--muted); font-size: 0.95rem; }
 
-    /* Case study placeholder */
+    /* Case study */
     .case-slot {
       display: grid;
-      grid-template-columns: 280px 1fr;
+      grid-template-columns: 1fr;
       gap: 1.5rem;
       align-items: center;
-    }
-    .placeholder-tag {
-      display: inline-block;
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: #9a3412;
-      background: #ffedd5;
-      padding: 0.2rem 0.5rem;
-      border-radius: 999px;
-      margin-bottom: 0.75rem;
-    }
-    .photo-slot {
-      background: #e2e8f0;
-      border-radius: 12px;
-      min-height: 200px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 1.25rem;
-      color: var(--muted);
-      font-size: 0.9rem;
     }
     .case-slot h3 { margin-bottom: 0.4rem; }
 
@@ -762,6 +738,7 @@
       html { scroll-behavior: auto; }
     }
   </style>
+  <link rel="stylesheet" href="css/directory.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -786,8 +763,9 @@
         <span></span><span></span><span></span>
       </button>
       <nav class="nav" id="siteNav">
+        <a href="directory.html">All products</a>
+        <a href="#proof">Proof</a>
         <a href="#how">How it works</a>
-        <a href="#who">Who it’s for</a>
         <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
         <a href="login.html">Log in</a>
@@ -800,40 +778,26 @@
     <section class="hero">
       <div class="hero-inner">
         <div>
-          <p class="eyebrow">For small food and drink makers</p>
-          <h1>A QR on the pack. Nutrition, ingredients, and your story in one scan.</h1>
-          <p class="lede">BizTrack gives cottage-food producers, farmers-market vendors, craft beverage makers, and small brands a mobile page for each product. Shoppers use their phone camera. You never need an app or a crypto wallet.</p>
+          <p class="eyebrow">A public record of what companies actually make</p>
+          <h1>See what’s in it, and where it was made.</h1>
+          <p class="lede">BizTrack is for anything you eat, drink or put on your body: food, drinks, makeup, cosmetics and skincare. Makers submit photos, videos and the location where each product was made. Every company gets a profile that shows what it has really produced.</p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="register.html">Get started free</a>
-            <a class="btn btn-secondary" href="#sample">Scan a sample product</a>
+            <a class="btn btn-primary" href="directory.html">See all products</a>
+            <a class="btn btn-secondary" href="register.html">Add your company</a>
           </div>
-          <p class="hero-note">The free plan includes 10 QR codes in total, so you can try it on a real label first.</p>
+          <p class="hero-note">Free to start: the free plan includes 10 QR codes in total.</p>
         </div>
-        <div class="phone-wrap" aria-hidden="false">
-          <div class="phone">
-            <div class="phone-bar"><span></span></div>
-            <div class="phone-screen">
-              <div class="mock-banner">Example of what a shopper sees</div>
-              <div class="mock-body">
-                <p class="mock-kicker">Verified record</p>
-                <h3>Your product name</h3>
-                <p class="mock-meta">Batch · origin · ingredients</p>
-                <div class="nf">
-                  <div class="nf-title">Nutrition Facts</div>
-                  <div class="nf-row strong"><span>Serving size</span><span>8 fl oz</span></div>
-                  <div class="nf-row strong"><span>Calories</span><span>110</span></div>
-                  <div class="nf-row"><span>Total Fat</span><span>0g</span></div>
-                  <div class="nf-row"><span>Sodium</span><span>15mg</span></div>
-                  <div class="nf-row"><span>Total Carbohydrate</span><span>28g</span></div>
-                  <div class="nf-row"><span>Protein</span><span>0g</span></div>
-                </div>
-                <div class="mock-chips">
-                  <span class="chip">Ingredients</span>
-                  <span class="chip">Origin</span>
-                  <span class="chip">Batch story</span>
-                </div>
-              </div>
-            </div>
+        <div class="phone-wrap">
+          <div class="record-card">
+            <h3>What every product record can include</h3>
+            <p class="sub">Submitted by the maker, published to their profile</p>
+            <ul class="checklist">
+              <li>Photos of the product and where it was made</li>
+              <li>Videos from the kitchen, workshop or lab</li>
+              <li>GPS location and a Google Maps pin</li>
+              <li>Ingredients, batch number and seal date</li>
+              <li>A permanent record on the XRP Ledger</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -842,22 +806,22 @@
     <section class="section bg-white" id="how">
       <div class="section-inner">
         <h2>How it works</h2>
-        <p class="section-lead">Three steps. No special hardware, and nothing for your customer to download.</p>
+        <p class="section-lead">Three steps. No special hardware, and nothing for anyone to download.</p>
         <div class="steps">
           <article class="step">
             <div class="step-num">1</div>
-            <h3>Add your product</h3>
-            <p>Create a page with nutrition facts, ingredients, origin, batch details, and photos. Sign up takes a few minutes.</p>
+            <h3>Submit your product</h3>
+            <p>Add ingredients, batch details, photos and videos, and the location where it was made. Sign up takes a few minutes.</p>
           </article>
           <article class="step">
             <div class="step-num">2</div>
-            <h3>Print the QR and put it on the pack</h3>
-            <p>Download the QR code and add it to your label, necker, or hang tag — alongside the information the law already requires on the pack.</p>
+            <h3>It goes on your company profile</h3>
+            <p>Each submission is recorded on the XRP Ledger and listed on your public profile, next to everything else you have made.</p>
           </article>
           <article class="step">
             <div class="step-num">3</div>
-            <h3>Shoppers scan with their camera</h3>
-            <p>Any smartphone camera opens the page. No app, no account, and no wallet for you or for them.</p>
+            <h3>Anyone can look it up</h3>
+            <p>Browse the directory, open a company, or scan the QR code on the pack with a phone camera. No app, no account, no wallet.</p>
           </article>
         </div>
       </div>
@@ -865,55 +829,95 @@
 
     <section class="section bg-page" id="who">
       <div class="section-inner">
-        <h2>Built for small food and drink makers</h2>
-        <p class="section-lead">If your label is already crowded, or you want a cleaner way to share what’s in the jar, this is for you.</p>
+        <h2>Made for anything you eat, drink or put on your body</h2>
+        <p class="section-lead">If it goes in you or on you, people deserve to see what it is and where it came from.</p>
         <div class="audiences">
           <article class="audience">
             <div class="audience-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 11h16v9H4zM8 11V7a4 4 0 0 1 8 0v4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3v8a2 2 0 0 0 2 2v8M10 3v8a2 2 0 0 1-2 2M18 21V3c-2 1.5-3 4-3 7v3h3" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
-            <h3>Cottage food</h3>
-            <p>Home bakers and jar-and-bottle makers who need a tidy place for ingredients, allergens, and the story behind a batch.</p>
-          </article>
-          <article class="audience">
-            <div class="audience-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20V10l8-6 8 6v10" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 20v-6h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <h3>Farmers market vendors</h3>
-            <p>A scan at the stall or later at home, so customers can read more than what fits on a small jar or bag.</p>
+            <h3>Food</h3>
+            <p>Sauces, snacks, baked goods, and packaged food: ingredients, batch and the kitchen it came from.</p>
           </article>
           <article class="audience">
             <div class="audience-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 3h4v3c1.2.8 2 2.2 2 4v10a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V10c0-1.8.8-3.2 2-4V3z" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 13h8" stroke-linecap="round"/></svg>
             </div>
-            <h3>Craft beverage</h3>
-            <p>Lemonade, kombucha, soda, cider, coffee, and other drinks that want nutrition, ingredients, and origin on a phone page.</p>
+            <h3>Drinks</h3>
+            <p>Lemonade, kombucha, soda, coffee and more, with the batch and the place it was made.</p>
           </article>
           <article class="audience">
             <div class="audience-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" stroke-linecap="round"/><rect x="3" y="4" width="18" height="16" rx="2"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 21v-8h6v8M10 13V8l2-5 2 5v5M7 21h10" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
-            <h3>Small CPG brands</h3>
-            <p>Growing packaged-food brands that want a consistent scan page across a short line of SKUs, without enterprise software.</p>
+            <h3>Makeup &amp; cosmetics</h3>
+            <p>Show what is in the formula and the lab, studio or workshop where it was made.</p>
+          </article>
+          <article class="audience">
+            <div class="audience-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3c3 4 6 6.5 6 10.5a6 6 0 0 1-12 0C6 9.5 9 7 12 3z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Skincare &amp; body care</h3>
+            <p>Lotions, balms, soaps and oils: ingredients, batch records and photos of the process.</p>
           </article>
         </div>
         <aside class="note">
           <h3>A QR adds information. It does not replace your required label.</h3>
-          <p>In the United States, a QR code on a food or drink package cannot stand in for information that must be printed on the label — such as the product name, net quantity, ingredient list, major allergens, the maker’s name, and, when required, the Nutrition Facts panel. Rules also vary by state for cottage-food products. Use BizTrack as an extra page shoppers can scan, and keep the required text on the pack.</p>
+          <p>In the United States, a QR code on a food, drink or cosmetic package cannot stand in for information that must be printed on the label, such as the product name, net quantity, ingredient list, major allergens and the maker’s name. Rules vary by product type and state. Use BizTrack as an extra, public page and keep the required text on the pack.</p>
         </aside>
       </div>
     </section>
 
-    <section class="section bg-white" id="sample">
+    <section class="section bg-white" id="proof">
       <div class="section-inner">
-        <p class="placeholder-tag">Placeholder — live sample pack</p>
-        <h2>Scan a sample product</h2>
-        <p class="section-lead">We have not published a public demo product ID on the live site yet, so this is a clearly marked placeholder. When you have a sample pack you are willing to show, replace this block with a link to <code>verify.html?id=YOUR_PRODUCT_ID</code>.</p>
-        <div class="cta-row">
-          <a class="btn btn-outline" href="verify.html">Open the product verifier</a>
-          <a class="btn btn-navy" href="register.html">Create your own product page</a>
+        <h2>Proof you can look at, not just a claim</h2>
+        <p class="section-lead">Anyone can write “handmade locally” on a label. On BizTrack the maker submits the evidence, and it sits on the record next to the product.</p>
+        <div class="proof-grid">
+          <article class="proof-item">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3.2"/><path d="M8 5l1.2-2h5.6L16 5" stroke-linejoin="round"/></svg></div>
+            <h3>Photos</h3>
+            <p>Pictures of the product, the ingredients and the place it was made.</p>
+          </article>
+          <article class="proof-item">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z" stroke-linejoin="round"/></svg></div>
+            <h3>Videos</h3>
+            <p>Short clips from the kitchen, workshop or lab, in the maker’s own words.</p>
+          </article>
+          <article class="proof-item">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
+            <h3>GPS &amp; Google Maps</h3>
+            <p>The location where it was made, with a map link anyone can open.</p>
+          </article>
+          <article class="proof-item">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1" stroke-linecap="round"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 10 18.7l1-1" stroke-linecap="round"/></svg></div>
+            <h3>A permanent record</h3>
+            <p>The submission is written to the XRP Ledger, so it can be checked later.</p>
+          </article>
         </div>
-        <p class="price-fine">The verifier asks for a product ID and will show “Product not found” until a real ID is added to the sample link above.</p>
+        <p class="price-fine">A record shows what the maker submitted and that it was published. It does not, on its own, prove that every claim is true, and it cannot tell whether a package was opened after it was sealed.</p>
+      </div>
+    </section>
+
+    <section class="section bg-page" id="directory">
+      <div class="section-inner">
+        <h2>Like a professional profile, but for what you make</h2>
+        <p class="section-lead">Instead of messages and self-descriptions, a company profile on BizTrack is a list of the real products it has produced, each with its own proof. Browse every product, or open a company to see all of its submissions.</p>
+        <div class="feature-co">
+          <a class="card company-card" href="company.html?c=heavenly-squeeze">
+            <div class="co-head"><img class="co-logo" src="images/heavenly-squeeze-logo.jpg" alt="Heavenly Squeeze logo" width="64" height="64" loading="lazy">
+              <div><div class="co-name">Heavenly Squeeze with Amery &amp; CJ</div><div class="co-type">Family-run lemonade brand</div></div></div>
+            <p>BizTrack’s first company. Open the profile to see everything they have submitted.</p>
+            <div class="card-foot"><span>Company profile</span><span>View profile →</span></div>
+          </a>
+          <div>
+            <h3 style="margin-bottom:.5rem;">One place to see everything</h3>
+            <p style="color:var(--muted);margin-bottom:1.25rem;">The directory lists every product record on BizTrack and the companies behind them. We are early: there is one company so far, and the directory grows as makers publish.</p>
+            <div class="cta-row">
+              <a class="btn btn-navy" href="directory.html">See all products</a>
+              <a class="btn btn-outline" href="register.html">Add your company</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -984,10 +988,6 @@
     <section class="section bg-page" id="case-study">
       <div class="section-inner">
         <div class="case-slot">
-          <div>
-            <p class="placeholder-tag">Placeholder — product photo</p>
-            <div class="photo-slot">Add a photo of a real labeled pack here, with the maker’s written permission. Do not use stock photos posed as customers.</div>
-          </div>
           <div class="testimonial">
             <h3 class="testimonial-title">From our first customer</h3>
             <div class="testimonial-body">
@@ -995,7 +995,7 @@
               <blockquote class="testimonial-quote">
                 <p>“I started my lemonade business with my two kids and my wife. We needed help making labels for nutrition facts and barcodes, and Zach with BizTrack came in clutch with exactly what we needed. He'll always have me and my family as supporters. Thank you for all the blessings you've helped bring to me and my family.”</p>
                 <footer>
-                  <cite>— Heavenly Squeeze, with Amery &amp; CJ</cite>
+                  <cite>— <a href="company.html?c=heavenly-squeeze">Heavenly Squeeze, with Amery &amp; CJ</a></cite>
                   <span class="testimonial-label">Family-run lemonade brand</span>
                 </footer>
               </blockquote>
@@ -1019,8 +1019,8 @@
             <p class="answer">No. You create an account, pay in U.S. dollars, and we handle the technical steps behind the record.</p>
           </details>
           <details class="faq-item">
-            <summary>Can this QR code replace the required information on my food label?</summary>
-            <p class="answer">No. Use it as an added page — for extra nutrition detail, ingredients, origin, and batch story — and keep the required printed information on the pack. U.S. food labeling rules, and state cottage-food rules, still apply. If you make a nutrition or health claim on the pack or on the scan page, that can also change what you must print. This is not legal advice; check the rules that apply to your product.</p>
+            <summary>Can this QR code replace the required information on my label?</summary>
+            <p class="answer">No. Use it as an added page, for extra ingredients, origin, batch story and proof, and keep the required printed information on the pack. U.S. labeling rules for food, drinks and cosmetics, and state rules, still apply. If you make a nutrition, health or other claim on the pack or on the page, that can also change what you must print. This is not legal advice; check the rules that apply to your product.</p>
           </details>
           <details class="faq-item">
             <summary>What do I get on the free plan?</summary>
@@ -1028,11 +1028,15 @@
           </details>
           <details class="faq-item">
             <summary>What can go on the customer page?</summary>
-            <p class="answer">Nutrition facts, ingredients, origin, batch details, photos, and the story you want shoppers to read. The exact fields you will see in the account depend on the live product form.</p>
+            <p class="answer">Ingredients, nutrition facts, origin, batch details, photos, and the location where the product was made, plus the story you want people to read. Videos are part of the proof makers are asked to add. The exact fields you will see in the account depend on the live product form.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Who can see my company and products?</summary>
+            <p class="answer">Product records you publish are listed in the public <a href="directory.html">directory</a>, and your company gets a profile page showing all of its submissions. That is the point: people can see what you have actually produced.</p>
           </details>
           <details class="faq-item">
             <summary>What is the “permanent record”?</summary>
-            <p class="answer">Product details are stored on IPFS, and a record is written to the XRP Ledger so the published page can be checked later. That is a way to show the record has not been quietly swapped. It is not a certificate that a recipe, farm, or claim is true.</p>
+            <p class="answer">Product details are stored on IPFS, and a record is written to the XRP Ledger so the published page can be checked later. That is a way to show the record has not been quietly swapped. It is not a certificate that a recipe, ingredient, location, or claim is true.</p>
           </details>
         </div>
       </div>
@@ -1073,11 +1077,13 @@
             </svg>
             BizTrack
           </a>
-          <p class="footer-copy">A QR on the pack for nutrition, ingredients, origin, and batch story. For small food and drink makers.</p>
+          <p class="footer-copy">A public record of what companies actually make: food, drinks, makeup, cosmetics and skincare, with photos, videos and location.</p>
         </div>
         <div class="footer-cols">
           <div>
             <h3>Product</h3>
+            <a href="directory.html">All products</a>
+            <a href="company.html?c=heavenly-squeeze">Heavenly Squeeze</a>
             <a href="#how">How it works</a>
             <a href="#pricing">Pricing</a>
             <a href="pricing-public.html">Full plans</a>

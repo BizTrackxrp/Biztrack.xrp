@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company profile — BizTrack directory</title>
+  <meta name="description" content="A company profile on BizTrack: everything the company has submitted, with the maker’s photos, videos and location.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="canonical" href="https://www.biztrack.io/company.html?c=heavenly-squeeze">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Company profile — BizTrack directory">
+  <meta property="og:description" content="A company profile on BizTrack: everything the company has submitted, with the maker’s photos, videos and location.">
+  <meta property="og:image" content="https://www.biztrack.io/images/og-image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/directory.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">
+        <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="logoG" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#3b82f6"/>
+              <stop offset="100%" stop-color="#8b5cf6"/>
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="14" fill="url(#logoG)"/>
+          <path d="M16 16h10v3H19v7h-3V16zm22 0h10v10h-3v-7h-7V16zM16 38h3v7h7v3H16V38zm25 7v-7h3v10H38v-3h3z" fill="#fff"/>
+          <path d="M24.5 33.2l5 5 10.5-11.2 2.3 2.2-12.8 13.6-7.2-7.2 2.2-2.4z" fill="#fff"/>
+        </svg>
+        BizTrack
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="siteNav">
+        <a href="directory.html">All products</a>
+        <a href="index.html#proof">Proof</a>
+        <a href="index.html#how">How it works</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="login.html">Log in</a>
+        <a class="nav-cta" href="register.html">Get started free</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main"><div id="profileRoot"><section class="section bg-white"><div class="section-inner"><p>Loading profile…</p>
+  <noscript><p>Turn on JavaScript to see this profile.</p></noscript></div></section></div></main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <a class="logo" href="index.html">
+            <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+              <rect width="64" height="64" rx="14" fill="#3b82f6"/>
+              <path d="M16 16h10v3H19v7h-3V16zm22 0h10v10h-3v-7h-7V16zM16 38h3v7h7v3H16V38zm25 7v-7h3v10H38v-3h3z" fill="#fff"/>
+              <path d="M24.5 33.2l5 5 10.5-11.2 2.3 2.2-12.8 13.6-7.2-7.2 2.2-2.4z" fill="#fff"/>
+            </svg>
+            BizTrack
+          </a>
+          <p class="footer-copy">A public record of what companies actually make: food, drinks, makeup, cosmetics and skincare, with photos, videos and location.</p>
+        </div>
+        <div class="footer-cols">
+          <div>
+            <h3>Product</h3>
+            <a href="directory.html">All products</a>
+            <a href="company.html?c=heavenly-squeeze">Heavenly Squeeze</a>
+            <a href="index.html#how">How it works</a>
+            <a href="index.html#pricing">Pricing</a>
+            <a href="pricing-public.html">Full plans</a>
+            <a href="register.html">Create an account</a>
+            <a href="login.html">Log in</a>
+            <a href="verify.html">Verify a product</a>
+          </div>
+          <div>
+            <h3>Company</h3>
+            <a href="index.html#contact">Contact</a>
+            <a href="mailto:info@biztrack.io">info@biztrack.io</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="faq.html">FAQ</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> BizTrack, operated by Aventra LLC.</p>
+        <p>Contact: <a href="mailto:info@biztrack.io" style="color:#cbd5e1;">info@biztrack.io</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/directory.js"></script>
+  <script>BizTrackDirectory.initCompany();</script>
+  <script>
+    (function () {
+      var toggle = document.getElementById("menuToggle"), nav = document.getElementById("siteNav");
+      if (!toggle || !nav) return;
+      toggle.addEventListener("click", function () {
+        var open = nav.classList.toggle("open");
+        toggle.classList.toggle("open", open);
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+    })();
+  </script>
+</body>
+</html>

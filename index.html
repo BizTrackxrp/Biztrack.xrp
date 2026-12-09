@@ -567,10 +567,7 @@
       display: grid;
       grid-template-columns: 280px 1fr;
       gap: 1.5rem;
-      align-items: stretch;
-      border: 2px dashed #94a3b8;
-      box-shadow: none;
-      background: #f8fafc;
+      align-items: center;
     }
     .placeholder-tag {
       display: inline-block;
@@ -597,6 +594,52 @@
       font-size: 0.9rem;
     }
     .case-slot h3 { margin-bottom: 0.4rem; }
+
+    /* Customer testimonial */
+    .testimonial-title {
+      font-size: 1.3rem;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      margin-bottom: 1rem;
+      color: var(--navy);
+    }
+    .testimonial-body {
+      display: grid;
+      grid-template-columns: 170px 1fr;
+      gap: 1.35rem;
+      align-items: center;
+    }
+    .testimonial-logo {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+    }
+    .testimonial-quote {
+      margin: 0;
+      position: relative;
+      padding-left: 1.1rem;
+      border-left: 3px solid var(--blue-bright);
+    }
+    .testimonial-quote p {
+      color: var(--text);
+      font-size: 1.05rem;
+      line-height: 1.65;
+    }
+    .testimonial-quote footer { margin-top: 0.85rem; }
+    .testimonial-quote cite {
+      display: block;
+      font-style: normal;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .testimonial-label {
+      display: block;
+      margin-top: 0.1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
 
     /* FAQ */
     .faq-list { display: flex; flex-direction: column; gap: 0.75rem; }
@@ -708,7 +751,8 @@
       .nav-cta { text-align: center; margin-top: 0.35rem; }
       .hero .cta-row .btn { min-width: min(100%, 20rem); }
       .prices { padding-top: 0.5rem; }
-      .steps, .audiences, .prices { grid-template-columns: 1fr; }
+      .steps, .audiences, .prices, .testimonial-body { grid-template-columns: 1fr; }
+      .testimonial-logo { max-width: 240px; margin: 0 auto; }
       .hero { padding: 2.75rem 1.15rem 3rem; }
       .section { padding: 3.25rem 1.15rem; }
       .footer-top { flex-direction: column; }
@@ -944,10 +988,18 @@
             <p class="placeholder-tag">Placeholder — product photo</p>
             <div class="photo-slot">Add a photo of a real labeled pack here, with the maker’s written permission. Do not use stock photos posed as customers.</div>
           </div>
-          <div>
-            <p class="placeholder-tag">Placeholder — case study</p>
-            <h3>A customer story will go here</h3>
-            <p class="section-lead" style="margin-bottom:0;">This slot is reserved for a short, factual story from a food or drink maker who has used BizTrack on a packaged product — what they put on the page, and how the QR is used on the label. Do not add a name, quote, logo, or photo until you have written permission.</p>
+          <div class="testimonial">
+            <h3 class="testimonial-title">From our first customer</h3>
+            <div class="testimonial-body">
+              <img class="testimonial-logo" src="images/heavenly-squeeze-logo.jpg" alt="Heavenly Squeeze with Amery &amp; CJ logo" width="600" height="612" loading="lazy">
+              <blockquote class="testimonial-quote">
+                <p>“I started my lemonade business with my two kids and my wife. We needed help making labels for nutrition facts and barcodes, and Zach with BizTrack came in clutch with exactly what we needed. He'll always have me and my family as supporters. Thank you for all the blessings you've helped bring to me and my family.”</p>
+                <footer>
+                  <cite>— Heavenly Squeeze, with Amery &amp; CJ</cite>
+                  <span class="testimonial-label">Family-run lemonade brand</span>
+                </footer>
+              </blockquote>
+            </div>
           </div>
         </div>
       </div>
